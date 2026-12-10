@@ -51,13 +51,6 @@ I replaced the single card with a list of three items (Laptop, Phone, Headphones
 ![Exercise 6](screenshots/ex6.jpg)
 
 ## Exercise 7 - Overflow
-
-When I removed `Expanded` around the text in the `Row`, the long description was too wide and Flutter showed the yellow and black stripes with the error "A RenderFlex overflowed by 167 pixels on the right".
-
-![Overflow error](screenshots/ex7_error.jpg)
-
-I fixed it by putting the `Column` inside `Expanded`, so the text takes only the remaining space and goes to the next line.
-
 ![Overflow fixed](screenshots/ex7_fixed.jpg)
 
 ## Exercise 8 - Flutter inspector
@@ -67,7 +60,3 @@ I fixed it by putting the `Column` inside `Expanded`, so the text takes only the
 - **Constraints:** `BoxConstraints(w=331.3, 0.0<=h<=Infinity)`
 
 ![Inspector](screenshots/ex8.jpg)
-
-## Exercise 9 - Team project
-
-(Link or screenshot of the main screen of our team project.)
